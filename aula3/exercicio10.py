@@ -1,6 +1,6 @@
 peso = float(input("Insira seu peso: "))
 altura = float(input("Insira sua altura: "))
-calc_IMC = (peso / (altura)**2)
+calc_IMC = peso / (altura) ** 2
 
 print(f"Seu IMC é {calc_IMC:.1f}")
 

@@ -1,7 +1,7 @@
 nome = "Yan"
 idade = 27
 email = "yan@email.com"
-#salario = "Nenhum ;-;"
+# salario = "Nenhum ;-;"
 empregado = True
 
 nota1 = 8

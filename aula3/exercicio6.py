@@ -14,4 +14,4 @@ match idade:
     case _ if idade <= 5 and idade > 0:
         print(f"{nome}, menores de 5 anos ainda não tem idade suficiente")
     case _ if idade <= 0 or idade >= 120:
-        print (f"{nome}, você não inseriu uma idade válida")
+        print(f"{nome}, você não inseriu uma idade válida")

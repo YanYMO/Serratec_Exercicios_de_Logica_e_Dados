@@ -6,4 +6,6 @@ print(nome, idade)
 print(type(nome), type(idade))
 
 print(f"{nome} tem {idade} anos de idade.")
-print("O seu nome é %s, você tem a idade de %d e a altura de %.2f" %(nome, idade, altura))
+print(
+    "O seu nome é %s, você tem a idade de %d e a altura de %.2f" % (nome, idade, altura)
+)
