@@ -43,5 +43,5 @@ while True:
 os.system("clear")
 
 for i in range(len(produto)):
-    print(f"\n| {produto[i]} : qts -> {quantidade[i]} |")
-print(f"\nTotal de produtos: {sum(quantidade)}")
+    print(f"\n| {produto[i]} : qtd -> {quantidade[i]} unidades |")
+print(f"\nTotal de produtos: {sum(quantidade)} unidades")
